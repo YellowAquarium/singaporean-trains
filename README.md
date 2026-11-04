@@ -1,14 +1,14 @@
 # Subway Builder Singaporean Trains
 
-Subway Builder Singaporean Trains is a mod for Subway Builder that adds trains from Singapore's rail network. This pack contains every Mass Rapid Transit (MRT) rolling stock generation, from the original 1987 C151 to the trains being delivered for the Jurong Region and Cross Island Lines, along with every Light Rail Transit (LRT) generation, the Changi Airport Skytrain, the Sentosa Express monorail and the Johor Bahru-Singapore RTS Link.
+Subway Builder Singaporean Trains is a mod for Subway Builder that adds trains from Singapore's rail network. This pack contains every Mass Rapid Transit (MRT) rolling stock generation, from the original 1987 C151 to the trains being delivered for the Jurong Region and Cross Island Lines, along with every Light Rail Transit (LRT) generation, the Changi Airport Skytrain, the Sentosa Express monorail, the Johor Bahru-Singapore RTS Link and the KTM trains that have served Singapore.
 
 ## Track Types
 
-Each line has its own track type, named `{gauge}{line code}-{speed}`. The rubber-tyred LRT and Skytrain lines have no rail gauge, so they use `AGT` in place of the gauge. The Sentosa Express runs on a monorail beam, so it uses `MON`. Trains run only on their own line's track, as no Singapore lines share tracks.
+Each line has its own track type, named `{gauge}{line code}-{speed}`. The rubber-tyred LRT and Skytrain lines have no rail gauge, so they use `AGT` in place of the gauge. The Sentosa Express runs on a monorail beam, so it uses `MON`. KTM trains run on 1000mm metre-gauge track. Trains run only on their own line's track, as no Singapore lines share tracks.
 Initial builds should be done with a track option where applicable. Compatible tracks are listed at the end of the train name, e.g. both SG C151 NSEWL 1435NS and SG C151C NSEWL 1435NS are compatible with 1435NS-80 tracks. Specific trains can be chosen afterwards in the route menu.
 
 <details>
-<summary>Track list (12)</summary>
+<summary>Track list (13)</summary>
 
 <table style="width: auto">
   <tr>
@@ -76,11 +76,16 @@ Initial builds should be done with a track option where applicable. Compatible t
     <td>RTS Link</td>
     <td>80</td>
   </tr>
+  <tr>
+    <td>1000KT-120</td>
+    <td>KTM West Coast Line</td>
+    <td>120</td>
+  </tr>
 </table>
 
 </details>
 
-## Currently Available Trains (28)
+## Currently Available Trains (31)
 
 <details>
 <summary>North-South &amp; East-West Lines (7)</summary>
@@ -453,6 +458,42 @@ Initial builds should be done with a track option where applicable. Compatible t
     <td>CRRC Zhuzhou</td>
     <td>80</td>
     <td>1016</td>
+  </tr>
+</table>
+
+</details>
+
+<details>
+<summary>KTM (3)</summary>
+
+<table style="width: auto">
+  <tr>
+    <td><strong>Name</strong></td>
+    <td><strong>Description</strong></td>
+    <td><strong>Manufacturer</strong></td>
+    <td><strong>Top Speed (km/h)</strong></td>
+    <td><strong>Maximum Capacity</strong></td>
+  </tr>
+  <tr>
+    <td>SG KTM Class 25 Shuttle Tebrau 1000KT</td>
+    <td>KTM Class 25 diesel locomotive hauling 4 air-conditioned second class coaches on the Shuttle Tebrau between Woodlands Train Checkpoint and JB Sentral. In service since 2015 and due to end once the RTS Link opens. Manufacturer: EMD.</td>
+    <td>EMD</td>
+    <td>107</td>
+    <td>1080</td>
+  </tr>
+  <tr>
+    <td>SG KTM Class 22 Intercity 1000KT</td>
+    <td>KTM Class 22 diesel locomotive hauling KTM Intercity coaches on the West Coast Line, including services to Tanjong Pagar. In service from 1971 until its withdrawal in 2010. Manufacturer: English Electric / Metro-Cammell.</td>
+    <td>English Electric / Metro-Cammell</td>
+    <td>97</td>
+    <td>720</td>
+  </tr>
+  <tr>
+    <td>SG KTM Class 26 Intercity 1000KT</td>
+    <td>KTM Class 26 Blue Tiger diesel locomotive hauling KTM Intercity coaches on the West Coast Line, including services to Tanjong Pagar until the station closed in 2011. In service since 2003. Manufacturer: Bombardier / General Electric.</td>
+    <td>Bombardier / General Electric</td>
+    <td>120</td>
+    <td>720</td>
   </tr>
 </table>
 
