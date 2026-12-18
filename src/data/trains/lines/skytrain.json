@@ -63,6 +63,7 @@
     "compatibleTrackTypes": [
       "AGTCA-50"
     ],
+    "invisible": "track",
     "allowGradeCrossing": true,
     "gradeCrossingBaseCost": 300000,
     "gradeCrossingMaintenancePerYear": 8000,
@@ -138,6 +139,7 @@
     "compatibleTrackTypes": [
       "AGTCA-50"
     ],
+    "invisible": "track",
     "allowGradeCrossing": true,
     "gradeCrossingBaseCost": 300000,
     "gradeCrossingMaintenancePerYear": 8000,
@@ -202,6 +204,7 @@
     },
     "Manufacturer": [],
     "compatibleTrackTypes": [],
+    "invisible": "train",
     "allowGradeCrossing": true,
     "gradeCrossingBaseCost": 300000,
     "gradeCrossingMaintenancePerYear": 8000,

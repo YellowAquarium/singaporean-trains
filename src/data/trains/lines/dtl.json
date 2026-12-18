@@ -63,6 +63,7 @@
     "compatibleTrackTypes": [
       "1435DT-80"
     ],
+    "invisible": "track",
     "allowGradeCrossing": true,
     "gradeCrossingBaseCost": 350000,
     "gradeCrossingMaintenancePerYear": 9000,
@@ -139,6 +140,7 @@
     "compatibleTrackTypes": [
       "1435DT-80"
     ],
+    "invisible": "track",
     "allowGradeCrossing": true,
     "gradeCrossingBaseCost": 350000,
     "gradeCrossingMaintenancePerYear": 9000,
@@ -203,6 +205,7 @@
     },
     "Manufacturer": [],
     "compatibleTrackTypes": [],
+    "invisible": "train",
     "allowGradeCrossing": true,
     "gradeCrossingBaseCost": 350000,
     "gradeCrossingMaintenancePerYear": 9000,
